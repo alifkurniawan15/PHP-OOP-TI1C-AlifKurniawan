@@ -1,17 +1,16 @@
 <?php
-class domain {
-  protected static function getWebsiteName() {
-    return "W3Schools.com";
+class A {
+  public static function welcome() {
+    echo "SELAMAT SIANG!";
   }
 }
 
-class domainW3 extends domain {
-  public $websiteName;
-  public function __construct() {
-    $this->websiteName = parent::getWebsiteName();
+class B {
+  public function pesan() {
+    A::welcome();
   }
 }
 
-$domainW3 = new domainW3;
-echo $domainW3 -> websiteName;
+$obj = new B();
+echo $obj -> pesan();
 ?>
